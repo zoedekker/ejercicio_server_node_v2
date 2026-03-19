@@ -1,0 +1,35 @@
+body{
+    background-color: bisque;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+header{
+    background-color: #FF7B9C;
+    width: 100%;
+    display: flex;
+    border-radius: 25px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    align-items: center;
+    vertical-align: center;
+    justify-content: space-between;
+    
+}
+
+#logo img{
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    padding: 10px;
+    margin-left: 20px;
+}
+
+#titulo {
+    margin-right: 100px; /* Esto separa todo el bloque del borde derecho */
+    /* Opcional: si quieres que el texto esté alineado al final del div */
+    text-align: right; 
+}
+
+#titulo h1 {
+    margin: 0; /* Quita el margen por defecto del h1 para que no descuadre el header */
+}

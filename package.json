@@ -1,0 +1,21 @@
+{
+  "name": "ejercicio_2_server_node",
+  "version": "0.0.1",
+  "description": "Este es el segundo ejercicio para crear un server node, esta vez importare mis funciones con tipado module",
+  "license": "ISC",
+  "author": "Zoe Katherine Muñoz Acosta",
+  "type": "module",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "env-var": "^7.5.0",
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
